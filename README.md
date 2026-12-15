@@ -37,7 +37,13 @@ Ponte-Once-Store/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="839" height="377" alt="image" src="https://github.com/user-attachments/assets/cbffbdc0-e543-4d1f-abaf-94ac22eb4bc1" />
+<img width="840" height="398" alt="image" src="https://github.com/user-attachments/assets/0adc93cc-80f2-495c-8557-429a49b7eba5" />
+<img width="847" height="429" alt="image" src="https://github.com/user-attachments/assets/9f9a7c22-8a90-458b-aae3-31ff96e42d17" />
+
+
+
+
 
 ## Instalación y ejecución local
 
